@@ -15,7 +15,7 @@ function Herosection(){
            
            </div>
             </div>
-          <div className="justify-items-center-safe">
+          <div className="md:justify-items-center-safe justify-items-center">
             <img className="h-full md:max-h-100 max-h-80
              w-auto m-13 pb-18 md:m-0 md:py-0" src={Flyingcoffee} alt="flying-cup-of-coffee" />
           </div>

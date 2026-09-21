@@ -2,8 +2,8 @@
 import { useState } from "react";
 import { FaSearch } from "react-icons/fa";
 
-import Footer from "../../component/footer/Footer";
-import Header from "../../component/header/Header";
+import Footer from "../component/footer/Footer";
+import Header from "../component/header/Header";
 import HotBeverages from "../../assets/flying-cup-of-coffee.png";
 
 // Menu data
