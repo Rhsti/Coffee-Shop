@@ -10,7 +10,7 @@ import rezeptsmoothie from '../assets/rezept-smoothie.jpg'
 import { FaCoffee, FaHeart } from 'react-icons/fa'
 function Home() {
   return (
-    // <div >
+    
   <>
    
    
