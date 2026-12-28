@@ -4,7 +4,7 @@ import { FaSearch } from "react-icons/fa";
 
 import Footer from "../component/footer/Footer";
 import Header from "../component/header/Header";
-import HotBeverages from "../../assets/flying-cup-of-coffee.png";
+import HotBeverages from "../assets/flying-cup-of-coffee.png";
 
 // Menu data
 const menuItems = [
