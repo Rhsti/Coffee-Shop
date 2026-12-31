@@ -5,7 +5,7 @@ import buttercroissant from '../assets/buttercroissant.jpg'
 import tea from '../assets/tea.jpg'
 import coffee from '../assets/coffee.jpg'
 import sandwich from '../assets/sandwich.jpg'
-import smoothie from '../assets/smoothie.jpg'
+import smoothie from '../assets/Smoothie.jpg'
 import rezeptsmoothie from '../assets/rezept-smoothie.jpg'
 import { FaCoffee, FaHeart } from 'react-icons/fa'
 function Home() {
