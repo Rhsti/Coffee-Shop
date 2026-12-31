@@ -2,7 +2,7 @@
 
 A responsive coffee shop website built with React, Vite, and Tailwind CSS. The website includes Home, Menu, About, Location, and Contact sections.
 
-[**Live Demo:**](https://agent-6ab10ff394b82c41a8364d26--myoffee.netlify.app/)
+[**Live Demo:**](https://coffeshopps.netlify.app/)
 
 ## Technologies
 - React
